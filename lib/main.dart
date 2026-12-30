@@ -13,7 +13,7 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
         colorSchemeSeed: Colors.teal,
       ),
-
+      home: const HomeScreen(),
     );
   }
 }
